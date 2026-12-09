@@ -14,6 +14,7 @@
 [![Analytical Latency](https://img.shields.io/badge/Analytical%20Latency-%3C100ms%20(Snapshot%20Engine)-10B981.svg?style=flat-square)](https://github.com/omeko42/big-data-binops/blob/main/ARCHITECTURE.md)
 [![Security & License](https://img.shields.io/badge/License%20%7C%20NDA%20%7C%20SLA-FIDO2%20WebAuthn%20%2B%20Zero--Trust-059669.svg?style=flat-square)](https://github.com/omeko42/big-data-binops/blob/main/LICENSE.md)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Eko%20Agung%20(%40omeko42)-0A66C2.svg?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omeko42/)
+[![Saweria](https://img.shields.io/badge/Support%20Creator-Saweria-F59E0B.svg?style=flat-square&logo=buymeacoffee&logoColor=111827)](https://saweria.co/omeko42)
 
 ---
 
@@ -71,7 +72,24 @@ Starting my journey on the front lines of national operational data analysis at 
 
 ---
 
+## 🎨 Personal Creative Channels & Open-Source Support
+
+Outside enterprise systems engineering, I also build independent open-source tools and produce educational & retro low-poly PS2 animation content across multi-platform social channels:
+
+[![YouTube](https://img.shields.io/badge/YouTube-%40omeko42-DC2626.svg?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@omeko42)
+[![Instagram](https://img.shields.io/badge/Instagram-%40om.eko__42-E4405F.svg?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/om.eko_42)
+[![TikTok](https://img.shields.io/badge/TikTok-%40omeko__42-111827.svg?style=flat-square&logo=tiktok&logoColor=white)](https://www.tiktok.com/@omeko_42)
+[![Facebook](https://img.shields.io/badge/Facebook-Eko%20Agung-1877F2.svg?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/profile.php?id=61597308326386)
+
+If my independent open-source work, engineering notes, or creative content has been helpful to you and you would like to support future personal projects:
+
+[![Support via Saweria](https://img.shields.io/badge/Saweria-Support%20Open--Source%20%26%20Creative%20Work-F59E0B?style=for-the-badge&logo=buymeacoffee&logoColor=111827)](https://saweria.co/omeko42)
+
+> *Note: Voluntary support via Saweria is strictly for personal creative content and independent open-source projects, completely separate from official institutional systems.*
+
+---
+
 <div align="center">
-  <b>Eko Agung (`@omeko42`)</b> — <a href="https://github.com/omeko42">GitHub</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/omeko42/">LinkedIn</a><br/>
+  <b>Eko Agung (`@omeko42`)</b> — <a href="https://github.com/omeko42">GitHub</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/omeko42/">LinkedIn</a> &nbsp;|&nbsp; <a href="https://saweria.co/omeko42">Saweria</a><br/>
   <i>Full-Stack Software Engineer & System Architect • Founder of CAS (Community Anggota Serse) & Lead Architect of Big Data Binops (BDB)</i>
 </div>
