@@ -14,7 +14,7 @@
 [![Production Scale](https://img.shields.io/badge/DB%20Produksi-68,89%20Juta%2B%20Baris%20%7C%20171%20Tabel-336791.svg?style=flat-square&logo=postgresql&logoColor=white)](https://github.com/omeko42/big-data-binops/blob/main/database/schema/DATABASE_INVENTORY.md)
 [![Analytical Latency](https://img.shields.io/badge/Latensi%20Analitik-%3C100ms%20(Mesin%20Snapshot)-10B981.svg?style=flat-square)](https://github.com/omeko42/big-data-binops/blob/main/ARCHITECTURE.md)
 [![Security & License](https://img.shields.io/badge/Lisensi%20%7C%20NDA%20%7C%20SLA-FIDO2%20WebAuthn%20%2B%20Zero--Trust-059669.svg?style=flat-square)](https://github.com/omeko42/big-data-binops/blob/main/LICENSE.md)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Eko%20Agung%20(%40omeko42)-0A66C2.svg?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omeko42/)
+[![LinkedIn](https://img.shields.io/badge/Kontak%20Bisnis-LinkedIn-0A66C2.svg?style=flat-square&logo=linkedin&logoColor=white)](https://tbr.ink/Linkedin-omeko42)
 [![Saweria](https://img.shields.io/badge/Dukung%20Kreator-Saweria-F59E0B.svg?style=flat-square&logo=buymeacoffee&logoColor=111827)](https://saweria.co/omeko42)
 
 ---
@@ -93,16 +93,17 @@ Berangkat dari pengalaman langsung mengelola dan menganalisis data operasional n
 
 ---
 
-## 🎨 Kanal Kreatif Pribadi & Dukungan Open-Source
+## 🔗 Tautan Utama & Dukungan Open-Source
 
-Di luar rekayasa sistem *enterprise*, saya juga mengembangkan *tools* open-source independen serta memproduksi konten edukasi dan animasi retro *low-poly* PS2 di berbagai platform media sosial:
+| Produk / Tautan | Alamat |
+| :--- | :--- |
+| **Kontak Bisnis (LinkedIn)** | [tbr.ink/Linkedin-omeko42](https://tbr.ink/Linkedin-omeko42) |
+| **Manajemen Acaramu (MEPlan)** | [tbr.ink/meplan](https://tbr.ink/meplan) |
+| **Manajemen Keuanganmu (StashinMe)** | [tbr.ink/stashinme](https://tbr.ink/stashinme) |
+| **Menjadi Kontributor (Developer)** | [tbr.ink/GitHub-omeko42](https://tbr.ink/GitHub-omeko42) |
+| **Horor English** | [tbr.ink/horor-english-24okemo](https://tbr.ink/horor-english-24okemo) |
 
-[![YouTube](https://img.shields.io/badge/YouTube-%40omeko42-DC2626.svg?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@omeko42)
-[![Instagram](https://img.shields.io/badge/Instagram-%40om.eko__42-E4405F.svg?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/om.eko_42)
-[![TikTok](https://img.shields.io/badge/TikTok-%40omeko__42-111827.svg?style=flat-square&logo=tiktok&logoColor=white)](https://www.tiktok.com/@omeko_42)
-[![Facebook](https://img.shields.io/badge/Facebook-Eko%20Agung-1877F2.svg?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/profile.php?id=61597308326386)
-
-Jika karya *open-source*, catatan teknis, atau konten kreatif saya bermanfaat dan kamu ingin mendukung pengembangan proyek pribadi ke depannya:
+Jika karya *open-source*, produk independen, atau proyek kreatif saya bermanfaat dan kamu ingin mendukung pengembangan proyek pribadi ke depannya:
 
 [![Dukung via Saweria](https://img.shields.io/badge/Saweria-Dukung%20Open--Source%20%26%20Karya%20Kreatif-F59E0B?style=for-the-badge&logo=buymeacoffee&logoColor=111827)](https://saweria.co/omeko42)
 
@@ -111,6 +112,6 @@ Jika karya *open-source*, catatan teknis, atau konten kreatif saya bermanfaat da
 ---
 
 <div align="center">
-  <b>Eko Agung (`@omeko42`)</b> — <a href="https://github.com/omeko42">GitHub</a> &nbsp;|&nbsp; <a href="https://stashinme.biz.id">StashinMe</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/omeko42/">LinkedIn</a> &nbsp;|&nbsp; <a href="https://saweria.co/omeko42">Saweria</a><br/>
+  <b>Eko Agung (`@omeko42`)</b> — <a href="https://tbr.ink/GitHub-omeko42">GitHub</a> &nbsp;|&nbsp; <a href="https://tbr.ink/meplan">MEPlan</a> &nbsp;|&nbsp; <a href="https://tbr.ink/stashinme">StashinMe</a> &nbsp;|&nbsp; <a href="https://tbr.ink/Linkedin-omeko42">LinkedIn</a> &nbsp;|&nbsp; <a href="https://saweria.co/omeko42">Saweria</a><br/>
   <i>Full-Stack Software Engineer & System Architect • Pendiri CAS, Arsitek Utama Big Data Binops (BDB) & Kreator StashinMe</i>
 </div>

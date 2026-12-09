@@ -14,7 +14,7 @@
 [![Production Scale](https://img.shields.io/badge/Production%20DB-68.89M%2B%20Rows%20%7C%20171%20Tables-336791.svg?style=flat-square&logo=postgresql&logoColor=white)](https://github.com/omeko42/big-data-binops/blob/main/database/schema/DATABASE_INVENTORY.md)
 [![Analytical Latency](https://img.shields.io/badge/Analytical%20Latency-%3C100ms%20(Snapshot%20Engine)-10B981.svg?style=flat-square)](https://github.com/omeko42/big-data-binops/blob/main/ARCHITECTURE.md)
 [![Security & License](https://img.shields.io/badge/License%20%7C%20NDA%20%7C%20SLA-FIDO2%20WebAuthn%20%2B%20Zero--Trust-059669.svg?style=flat-square)](https://github.com/omeko42/big-data-binops/blob/main/LICENSE.md)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Eko%20Agung%20(%40omeko42)-0A66C2.svg?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omeko42/)
+[![LinkedIn](https://img.shields.io/badge/Business%20Contact-LinkedIn-0A66C2.svg?style=flat-square&logo=linkedin&logoColor=white)](https://tbr.ink/Linkedin-omeko42)
 [![Saweria](https://img.shields.io/badge/Support%20Creator-Saweria-F59E0B.svg?style=flat-square&logo=buymeacoffee&logoColor=111827)](https://saweria.co/omeko42)
 
 ---
@@ -93,16 +93,17 @@ Starting my journey on the front lines of national operational data analysis at 
 
 ---
 
-## 🎨 Personal Creative Channels & Open-Source Support
+## 🔗 Featured Links & Open-Source Support
 
-Outside enterprise systems engineering, I also build independent open-source tools and produce educational & retro low-poly PS2 animation content across multi-platform social channels:
+| Product / Link | URL |
+| :--- | :--- |
+| **Business Contact (LinkedIn)** | [tbr.ink/Linkedin-omeko42](https://tbr.ink/Linkedin-omeko42) |
+| **Event Management (MEPlan)** | [tbr.ink/meplan](https://tbr.ink/meplan) |
+| **Personal Finance (StashinMe)** | [tbr.ink/stashinme](https://tbr.ink/stashinme) |
+| **Become a Contributor (Developer)** | [tbr.ink/GitHub-omeko42](https://tbr.ink/GitHub-omeko42) |
+| **Horor English** | [tbr.ink/horor-english-24okemo](https://tbr.ink/horor-english-24okemo) |
 
-[![YouTube](https://img.shields.io/badge/YouTube-%40omeko42-DC2626.svg?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@omeko42)
-[![Instagram](https://img.shields.io/badge/Instagram-%40om.eko__42-E4405F.svg?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/om.eko_42)
-[![TikTok](https://img.shields.io/badge/TikTok-%40omeko__42-111827.svg?style=flat-square&logo=tiktok&logoColor=white)](https://www.tiktok.com/@omeko_42)
-[![Facebook](https://img.shields.io/badge/Facebook-Eko%20Agung-1877F2.svg?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/profile.php?id=61597308326386)
-
-If my independent open-source work, engineering notes, or creative content has been helpful to you and you would like to support future personal projects:
+If my independent open-source work, products, or creative projects have been helpful to you and you would like to support future personal projects:
 
 [![Support via Saweria](https://img.shields.io/badge/Saweria-Support%20Open--Source%20%26%20Creative%20Work-F59E0B?style=for-the-badge&logo=buymeacoffee&logoColor=111827)](https://saweria.co/omeko42)
 
@@ -111,6 +112,6 @@ If my independent open-source work, engineering notes, or creative content has b
 ---
 
 <div align="center">
-  <b>Eko Agung (`@omeko42`)</b> — <a href="https://github.com/omeko42">GitHub</a> &nbsp;|&nbsp; <a href="https://stashinme.biz.id">StashinMe</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/omeko42/">LinkedIn</a> &nbsp;|&nbsp; <a href="https://saweria.co/omeko42">Saweria</a><br/>
+  <b>Eko Agung (`@omeko42`)</b> — <a href="https://tbr.ink/GitHub-omeko42">GitHub</a> &nbsp;|&nbsp; <a href="https://tbr.ink/meplan">MEPlan</a> &nbsp;|&nbsp; <a href="https://tbr.ink/stashinme">StashinMe</a> &nbsp;|&nbsp; <a href="https://tbr.ink/Linkedin-omeko42">LinkedIn</a> &nbsp;|&nbsp; <a href="https://saweria.co/omeko42">Saweria</a><br/>
   <i>Full-Stack Software Engineer & System Architect • Founder of CAS, Lead Architect of Big Data Binops (BDB) & Creator of StashinMe</i>
 </div>
