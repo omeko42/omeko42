@@ -6,9 +6,10 @@
 
 # Eko Agung (`@omeko42`)
 ### Full-Stack Software Engineer & System Architect
-*Pendiri **CAS (Community Anggota Serse — 1.024+ Anggota)** & Arsitek Utama **Big Data Binops (BDB)***
+*Pendiri **CAS (Community Anggota Serse — 1.024+ Anggota)**, Arsitek Utama **Big Data Binops (BDB)** & Kreator **StashinMe***
 
 [![Flagship Platform](https://img.shields.io/badge/Platform%20Utama-Big%20Data%20Binops%20(BDB)%20v2.5-1E40AF.svg?style=flat-square)](https://github.com/omeko42/big-data-binops/blob/main/README.id.md)
+[![Produk SaaS](https://img.shields.io/badge/Produk%20SaaS-StashinMe%20(stashinme.biz.id)-0D9668.svg?style=flat-square&logo=vercel&logoColor=white)](https://stashinme.biz.id)
 [![Community](https://img.shields.io/badge/Komunitas-CAS%20(1.024%2B%20Anggota%20Aktif)-25D366.svg?style=flat-square&logo=whatsapp&logoColor=white)](https://github.com/omeko42/big-data-binops/blob/main/README.id.md)
 [![Production Scale](https://img.shields.io/badge/DB%20Produksi-68,89%20Juta%2B%20Baris%20%7C%20171%20Tabel-336791.svg?style=flat-square&logo=postgresql&logoColor=white)](https://github.com/omeko42/big-data-binops/blob/main/database/schema/DATABASE_INVENTORY.md)
 [![Analytical Latency](https://img.shields.io/badge/Latensi%20Analitik-%3C100ms%20(Mesin%20Snapshot)-10B981.svg?style=flat-square)](https://github.com/omeko42/big-data-binops/blob/main/ARCHITECTURE.md)
@@ -26,6 +27,7 @@ Berangkat dari pengalaman langsung mengelola dan menganalisis data operasional n
 
 1. **Mendirikan CAS (*Community Anggota Serse*)**: Membangun gerakan dan komunitas operasional organik dari bawah ke atas (*bottom-up*) yang menghimpun **1.024+ penyidik aktif, operator, Kanit Reskrim Polsek, hingga Kaur Binops (KBO)** se-Indonesia melalui grup komunikasi taktis WhatsApp dan forum internal **SHARESE** — menciptakan lingkar umpan balik (*feedback loop*) langsung antara petugas lapangan dan pengembangan sistem.
 2. **Merancang & Membangun Big Data Binops (BDB)**: Merekayasa platform tata kelola data operasional berdaulat dari nol — mengonsolidasikan data majemuk lintas sumber tanpa beban pengisian ganda (*bebas dobel input*), serta menghadirkan analitik kinerja nasional berkecepatan di bawah **100 milidetik** di seluruh 4 tingkatan kewilayahan (**Mabes Polri → 36 Polda → 508+ Polres → 4.900+ Polsek**).
+3. **Membangun StashinMe ([`stashinme.biz.id`](https://stashinme.biz.id))**: Merancang dan meluncurkan platform SaaS manajemen keuangan pribadi & kolaboratif secara independen — memadukan **pemindai struk Gemini AI**, **ekspor E-Statement bergaya perbankan**, **penganggaran berbasis satuan SBM 2025**, dan **mesin jadwal cicilan/PayLater 4 mode** di atas Next.js 16, Supabase, dan Vercel.
 
 ---
 
@@ -59,16 +61,35 @@ Berangkat dari pengalaman langsung mengelola dan menganalisis data operasional n
 
 ---
 
+## 💸 Produk SaaS Independen: [StashinMe](https://stashinme.biz.id) ([`omeko42/stashinmeid`](https://github.com/omeko42/stashinmeid))
+
+[**`StashinMe`**](https://stashinme.biz.id) adalah aplikasi web manajemen keuangan pribadi & grup kolaboratif bergaya *Calm Editorial Fintech* (**[Aplikasi Live](https://stashinme.biz.id)** | **[Coba Demo Interaktif](https://stashinme.biz.id/demo)** | **[Repositori GitHub](https://github.com/omeko42/stashinmeid)** | **[Sistem Desain (`DESIGN.md`)](https://github.com/omeko42/stashinmeid/blob/main/DESIGN.md)**).
+
+[![Aplikasi Live](https://img.shields.io/badge/Aplikasi%20Live-stashinme.biz.id-0D9668.svg?style=flat-square&logo=vercel&logoColor=white)](https://stashinme.biz.id)
+[![Demo Interaktif](https://img.shields.io/badge/Coba%20Sandbox-Demo%20Interaktif-2563EB.svg?style=flat-square)](https://stashinme.biz.id/demo)
+[![Stack](https://img.shields.io/badge/Stack-Next.js%2016%20%7C%20Supabase%20%7C%20Gemini%20AI-111827.svg?style=flat-square&logo=nextdotjs&logoColor=white)](https://github.com/omeko42/stashinmeid)
+
+### ✨ Kapabilitas Utama Produk
+| Kapabilitas | Sorotan Rekayasa & UX |
+| :--- | :--- |
+| **Ledger Multi-Ruang & Multi-Dompet** | Pencatatan saldo **Tunai vs Non-Tunai** terpadu lintas bank, e-wallet, dan kripto dengan konversi kurs otomatis (`IDR`, `USD`, `SGD`, `USDT`), dipisahkan rapi ke **Semua**, **Pribadi**, dan **Grup Kolega** (*Ruang Keuangan*). |
+| **Pemindai Struk Gemini AI & Brankas Struk** | Kompresi gambar otomatis di sisi klien, ekstraksi transaksi keluar lewat **Google Gemini API**, arsip struk privat di **Supabase Storage**, serta kuota penyimpanan & scan AI harian berbasis paket langganan. |
+| **Ekspor E-Statement Bergaya Bank** | Ekspor 4 format sekaligus: **PDF E-Statement** (ikon vektor saldo, 3 baris sejajar Total/Tunai/Non-Tunai & stempel waktu WIB), **Excel Multi-Sheet (`.xlsx`)**, **Word (`.docx`)**, dan **CSV**. |
+| **Anggaran SBM 2025 & Mesin Pinjaman 4 Mode** | Penganggaran berbasis `Qty × Harga Satuan` (`OH`, `OT`, `OB`, `OJ`, `OK` + satuan bebas tersimpan) serta 4 mode cicilan saling eksklusif (**Tetap**, **Rincian per Bulan PayLater**, **Hitung Bunga Flat/Floating**, **Bayar Sekaligus**) lengkap dengan Auto-Payment & Simulasi Pelunasan. |
+| **UI/UX Adaptif Lintas Gadget & Keamanan** | Arsitektur semantik `DESIGN.md` (terinspirasi Google Labs `stitch-skills`), tipografi fluid, grid bento responsif untuk HP/tablet/desktop, dwibahasa `ID`/`EN` (`504+` key paritas), Passkey FIDO2, PIN 6 Digit, 2FA, dan mode privasi saldo. |
+
+---
+
 ## 🛠️ Tumpukan Teknologi (*Technology Stack*)
 
 | Lapisan | Teknologi & Instrumen Produksi |
 | :--- | :--- |
-| **Bahasa Pemrograman** | TypeScript 5.7, JavaScript (Node.js 22.14), Python 3, SQL / PL/pgSQL |
-| **Backend & API Terdistribusi** | NestJS 11.1.6, TypeORM 0.3.24, Node.js 22.14 (Alpine), PM2 Cluster (32 workers), `@simplewebauthn/server` (FIDO2), Passport JWT, `otplib` (TOTP), Puppeteer + `qpdf`, ExcelJS, `pdfmake` |
-| **Frontend & Klien Web** | Next.js 16.2.10 (App Router, Standalone), React 19.2.4, PrimeReact 10.9.8, Chart.js 4.5.1, Lucide React, Axios, Offline-First IndexedDB (`bdb_offline_db`) |
-| **Otomatisasi Dokumen** | Python 3 `ThreadingHTTPServer` (`cas_doc_service.py` — Mesin Jukminu Polri), ONLYOFFICE Document Server (`onlyoffice-ds`), SQLite |
-| **Basis Data & Caching** | PostgreSQL 15/16 (171 tabel, 433 indeks, `pg_trgm`, Advisory Locks, custom PL/pgSQL triggers), Redis (`redis:alpine`, `ioredis`, `@keyv/redis` — 1.5 GB `allkeys-lru`) |
-| **Infrastruktur & DevOps** | MinIO S3 Object Storage, Nginx Reverse Proxy (TLS 1.2/1.3, HSTS), Docker & Docker Compose, Systemd, Linux Crontab |
+| **Bahasa Pemrograman** | TypeScript 5.7, JavaScript (Node.js 22/26), Python 3, SQL / PL/pgSQL |
+| **Backend, AI & API Terdistribusi** | NestJS 11.1.6, Next.js Route Handlers, Supabase (Auth, RLS, Storage), Google Gemini API, TypeORM 0.3.24, PM2 Cluster (32 workers), `@simplewebauthn/server` (FIDO2), Passport JWT, `otplib` (TOTP), Midtrans & PayPal Webhooks |
+| **Frontend & Klien Web** | Next.js 16 (App Router, Turbopack), React 19, Tailwind CSS 4, Framer Motion, Recharts, Chart.js 4.5, PrimeReact 10.9, `next-intl`, Lucide React, Offline-First IndexedDB |
+| **Mesin Dokumen & E-Statement** | Python 3 `ThreadingHTTPServer` (`cas_doc_service.py` — Mesin Jukminu Polri), ONLYOFFICE Document Server, Puppeteer + `qpdf`, `jsPDF` + `jspdf-autotable`, ExcelJS, `docx`, `pdfmake` |
+| **Basis Data & Caching** | PostgreSQL 15/16 (171 tabel, 433 indeks, `pg_trgm`, Advisory Locks, custom PL/pgSQL triggers, RLS), Redis (`redis:alpine`, `ioredis`, `@keyv/redis` — 1.5 GB `allkeys-lru`) |
+| **Infrastruktur & DevOps** | Vercel, Cloudflare DNS, MinIO S3 & Supabase Storage, Nginx Reverse Proxy (TLS 1.2/1.3, HSTS), Docker & Docker Compose, Systemd, Linux Crontab |
 
 ---
 
@@ -90,6 +111,6 @@ Jika karya *open-source*, catatan teknis, atau konten kreatif saya bermanfaat da
 ---
 
 <div align="center">
-  <b>Eko Agung (`@omeko42`)</b> — <a href="https://github.com/omeko42">GitHub</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/omeko42/">LinkedIn</a> &nbsp;|&nbsp; <a href="https://saweria.co/omeko42">Saweria</a><br/>
-  <i>Full-Stack Software Engineer & System Architect • Pendiri CAS (Community Anggota Serse) & Arsitek Utama Big Data Binops (BDB)</i>
+  <b>Eko Agung (`@omeko42`)</b> — <a href="https://github.com/omeko42">GitHub</a> &nbsp;|&nbsp; <a href="https://stashinme.biz.id">StashinMe</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/omeko42/">LinkedIn</a> &nbsp;|&nbsp; <a href="https://saweria.co/omeko42">Saweria</a><br/>
+  <i>Full-Stack Software Engineer & System Architect • Pendiri CAS, Arsitek Utama Big Data Binops (BDB) & Kreator StashinMe</i>
 </div>

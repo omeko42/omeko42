@@ -6,9 +6,10 @@
 
 # Eko Agung (`@omeko42`)
 ### Full-Stack Software Engineer & System Architect
-*Founder of **CAS (Community Anggota Serse — 1,024+ Members)** & Lead Architect of **Big Data Binops (BDB)***
+*Founder of **CAS (Community Anggota Serse — 1,024+ Members)**, Lead Architect of **Big Data Binops (BDB)** & Creator of **StashinMe***
 
 [![Flagship Platform](https://img.shields.io/badge/Flagship%20Platform-Big%20Data%20Binops%20(BDB)%20v2.5-1E40AF.svg?style=flat-square)](https://github.com/omeko42/big-data-binops)
+[![Personal SaaS](https://img.shields.io/badge/Personal%20SaaS-StashinMe%20(stashinme.biz.id)-0D9668.svg?style=flat-square&logo=vercel&logoColor=white)](https://stashinme.biz.id)
 [![Community](https://img.shields.io/badge/Community-CAS%20(1,024%2B%20Active%20Members)-25D366.svg?style=flat-square&logo=whatsapp&logoColor=white)](https://github.com/omeko42/big-data-binops)
 [![Production Scale](https://img.shields.io/badge/Production%20DB-68.89M%2B%20Rows%20%7C%20171%20Tables-336791.svg?style=flat-square&logo=postgresql&logoColor=white)](https://github.com/omeko42/big-data-binops/blob/main/database/schema/DATABASE_INVENTORY.md)
 [![Analytical Latency](https://img.shields.io/badge/Analytical%20Latency-%3C100ms%20(Snapshot%20Engine)-10B981.svg?style=flat-square)](https://github.com/omeko42/big-data-binops/blob/main/ARCHITECTURE.md)
@@ -26,6 +27,7 @@ Starting my journey on the front lines of national operational data analysis at 
 
 1. **Founded CAS (*Community Anggota Serse*)**: Built an organic, bottom-up operational community uniting **1,024+ active criminal investigation personnel, operators, Kanit Reskrim Polsek, and Kaur Binops (KBO)** across Indonesia via tactical WhatsApp groups and the in-app **SHARESE** forum — creating a direct real-time feedback loop between field investigators and core engineering.
 2. **Architected Big Data Binops (BDB)**: Designed and engineered a sovereign, enterprise-grade operational data platform from the ground up — consolidating multi-source law enforcement records, eliminating double data entry (*zero double-input*), and delivering sub-100ms national analytical dashboards across **Mabes Polri → 36 Polda → 508+ Polres → 4,900+ Polsek**.
+3. **Built StashinMe ([`stashinme.biz.id`](https://stashinme.biz.id))**: Independently designed, engineered, and launched a full-stack personal & collaborative finance SaaS platform — combining **Gemini AI receipt scanning**, **bank-grade E-Statement reporting**, **SBM 2025 unit budgeting**, and a **4-mode loan/PayLater schedule engine** on Next.js 16, Supabase, and Vercel.
 
 ---
 
@@ -59,16 +61,35 @@ Starting my journey on the front lines of national operational data analysis at 
 
 ---
 
+## 💸 Independent SaaS Product: [StashinMe](https://stashinme.biz.id) ([`omeko42/stashinmeid`](https://github.com/omeko42/stashinmeid))
+
+[**`StashinMe`**](https://stashinme.biz.id) is an independent personal & collaborative financial management web application built with a *Calm Editorial Fintech* design language (**[Live App](https://stashinme.biz.id)** | **[Interactive Sandbox Demo](https://stashinme.biz.id/demo)** | **[GitHub Repository](https://github.com/omeko42/stashinmeid)** | **[Design System (`DESIGN.md`)](https://github.com/omeko42/stashinmeid/blob/main/DESIGN.md)**).
+
+[![Live App](https://img.shields.io/badge/Live%20App-stashinme.biz.id-0D9668.svg?style=flat-square&logo=vercel&logoColor=white)](https://stashinme.biz.id)
+[![Interactive Demo](https://img.shields.io/badge/Try%20Sandbox-Interactive%20Demo-2563EB.svg?style=flat-square)](https://stashinme.biz.id/demo)
+[![Stack](https://img.shields.io/badge/Stack-Next.js%2016%20%7C%20Supabase%20%7C%20Gemini%20AI-111827.svg?style=flat-square&logo=nextdotjs&logoColor=white)](https://github.com/omeko42/stashinmeid)
+
+### ✨ Key Product Capabilities
+| Capability | Engineering & UX Highlights |
+| :--- | :--- |
+| **Multi-Space & Multi-Wallet Ledger** | Unified **Cash vs Non-Cash** balance tracking across banks, e-wallets, and crypto with live FX conversion (`IDR`, `USD`, `SGD`, `USDT`), separated cleanly into **All**, **Personal**, and **Shared Group Workspaces** (*Ruang Keuangan*). |
+| **Gemini AI Receipt Scanner & Archive** | Client-side high-efficiency image compression, automatic outflow extraction via **Google Gemini API**, private **Supabase Storage** receipt vault, and tier-aware daily AI & storage quotas. |
+| **Bank-Grade E-Statement Export** | 4-format export suite: **PDF E-Statement** (vector balance icons, 3-row aligned Total/Cash/Non-Cash running balances & WIB timestamps), **Multi-Sheet Excel (`.xlsx`)**, **Word (`.docx`)**, and **CSV**. |
+| **SBM 2025 Budgeting & 4-Mode Loan Engine** | Unit-based budgeting (`Qty × Price` with `OH`, `OT`, `OB`, `OJ`, `OK` + custom saved units) and mutually exclusive loan modes (**Fixed**, **Per-Month Variable PayLater**, **Flat/Floating Interest Calc**, **One-Time Lumpsum**) with Auto-Payment & Payoff Simulator. |
+| **Adaptive Multi-Device UI & Security** | Semantic `DESIGN.md` architecture (inspired by Google Labs `stitch-skills`), fluid typography, bento responsive grids across phone/tablet/desktop, bilingual `ID`/`EN` (`504+` parity keys), FIDO2 Passkey, 6-Digit PIN, 2FA, and privacy balance masking. |
+
+---
+
 ## 🛠️ Technology Stack & Engineering Competencies
 
 | Layer | Technologies & Tools |
 | :--- | :--- |
-| **Languages** | TypeScript 5.7, JavaScript (Node.js 22.14), Python 3, SQL / PL/pgSQL |
-| **Backend & Distributed API** | NestJS 11.1.6, TypeORM 0.3.24, Node.js 22.14 (Alpine), PM2 Cluster (32 workers), `@simplewebauthn/server` (FIDO2), Passport JWT, `otplib` (TOTP), Puppeteer + `qpdf`, ExcelJS, `pdfmake` |
-| **Frontend & Web Client** | Next.js 16.2.10 (App Router, Standalone), React 19.2.4, PrimeReact 10.9.8, Chart.js 4.5.1, Lucide React, Axios, Offline-First IndexedDB (`bdb_offline_db`) |
-| **Document Automation** | Python 3 `ThreadingHTTPServer` (`cas_doc_service.py` — Jukminu Polri Engine), ONLYOFFICE Document Server (`onlyoffice-ds`), SQLite |
-| **Database & Caching** | PostgreSQL 15/16 (171 tables, 433 indexes, `pg_trgm`, Advisory Locks, custom PL/pgSQL triggers), Redis (`redis:alpine`, `ioredis`, `@keyv/redis` — 1.5 GB `allkeys-lru`) |
-| **Infrastructure & DevOps** | MinIO S3 Object Storage, Nginx Reverse Proxy (TLS 1.2/1.3, HSTS), Docker & Docker Compose, Systemd, Linux Crontab |
+| **Languages** | TypeScript 5.7, JavaScript (Node.js 22/26), Python 3, SQL / PL/pgSQL |
+| **Backend, AI & Distributed API** | NestJS 11.1.6, Next.js Route Handlers, Supabase (Auth, RLS, Storage), Google Gemini API, TypeORM 0.3.24, PM2 Cluster (32 workers), `@simplewebauthn/server` (FIDO2), Passport JWT, `otplib` (TOTP), Midtrans & PayPal Webhooks |
+| **Frontend & Web Client** | Next.js 16 (App Router, Turbopack), React 19, Tailwind CSS 4, Framer Motion, Recharts, Chart.js 4.5, PrimeReact 10.9, `next-intl`, Lucide React, Offline-First IndexedDB |
+| **Document & E-Statement Engines** | Python 3 `ThreadingHTTPServer` (`cas_doc_service.py` — Jukminu Polri Engine), ONLYOFFICE Document Server, Puppeteer + `qpdf`, `jsPDF` + `jspdf-autotable`, ExcelJS, `docx`, `pdfmake` |
+| **Database & Caching** | PostgreSQL 15/16 (171 tables, 433 indexes, `pg_trgm`, Advisory Locks, custom PL/pgSQL triggers, RLS), Redis (`redis:alpine`, `ioredis`, `@keyv/redis` — 1.5 GB `allkeys-lru`) |
+| **Infrastructure & DevOps** | Vercel, Cloudflare DNS, MinIO S3 & Supabase Storage, Nginx Reverse Proxy (TLS 1.2/1.3, HSTS), Docker & Docker Compose, Systemd, Linux Crontab |
 
 ---
 
@@ -90,6 +111,6 @@ If my independent open-source work, engineering notes, or creative content has b
 ---
 
 <div align="center">
-  <b>Eko Agung (`@omeko42`)</b> — <a href="https://github.com/omeko42">GitHub</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/omeko42/">LinkedIn</a> &nbsp;|&nbsp; <a href="https://saweria.co/omeko42">Saweria</a><br/>
-  <i>Full-Stack Software Engineer & System Architect • Founder of CAS (Community Anggota Serse) & Lead Architect of Big Data Binops (BDB)</i>
+  <b>Eko Agung (`@omeko42`)</b> — <a href="https://github.com/omeko42">GitHub</a> &nbsp;|&nbsp; <a href="https://stashinme.biz.id">StashinMe</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/omeko42/">LinkedIn</a> &nbsp;|&nbsp; <a href="https://saweria.co/omeko42">Saweria</a><br/>
+  <i>Full-Stack Software Engineer & System Architect • Founder of CAS, Lead Architect of Big Data Binops (BDB) & Creator of StashinMe</i>
 </div>
