@@ -6,9 +6,10 @@
 
 # Eko Agung (`@omeko42`)
 ### Full-Stack Software Engineer & System Architect
-*Pendiri **CAS (Community Anggota Serse — 1.024+ Anggota)**, Arsitek Utama **Big Data Binops (BDB)** & Kreator **StashinMe***
+*Pendiri **CAS (Community Anggota Serse — 1.024+ Anggota)**, Arsitek Utama **Big Data Binops (BDB)**, Kreator **MEPlan** & **StashinMe***
 
 [![Flagship Platform](https://img.shields.io/badge/Platform%20Utama-Big%20Data%20Binops%20(BDB)%20v2.5-1E40AF.svg?style=flat-square)](https://github.com/omeko42/big-data-binops/blob/main/README.id.md)
+[![Event SaaS](https://img.shields.io/badge/Event%20SaaS-MEPlan%20(meplan.biz.id)-C5A059.svg?style=flat-square&logo=vercel&logoColor=white)](https://meplan.biz.id)
 [![Produk SaaS](https://img.shields.io/badge/Produk%20SaaS-StashinMe%20(stashinme.biz.id)-0D9668.svg?style=flat-square&logo=vercel&logoColor=white)](https://stashinme.biz.id)
 [![Community](https://img.shields.io/badge/Komunitas-CAS%20(1.024%2B%20Anggota%20Aktif)-25D366.svg?style=flat-square&logo=whatsapp&logoColor=white)](https://github.com/omeko42/big-data-binops/blob/main/README.id.md)
 [![Production Scale](https://img.shields.io/badge/DB%20Produksi-68,89%20Juta%2B%20Baris%20%7C%20171%20Tabel-336791.svg?style=flat-square&logo=postgresql&logoColor=white)](https://github.com/omeko42/big-data-binops/blob/main/database/schema/DATABASE_INVENTORY.md)
@@ -28,6 +29,7 @@ Berangkat dari pengalaman langsung mengelola dan menganalisis data operasional n
 1. **Mendirikan CAS (*Community Anggota Serse*)**: Membangun gerakan dan komunitas operasional organik dari bawah ke atas (*bottom-up*) yang menghimpun **1.024+ penyidik aktif, operator, Kanit Reskrim Polsek, hingga Kaur Binops (KBO)** se-Indonesia melalui grup komunikasi taktis WhatsApp dan forum internal **SHARESE** — menciptakan lingkar umpan balik (*feedback loop*) langsung antara petugas lapangan dan pengembangan sistem.
 2. **Merancang & Membangun Big Data Binops (BDB)**: Merekayasa platform tata kelola data operasional berdaulat dari nol — mengonsolidasikan data majemuk lintas sumber tanpa beban pengisian ganda (*bebas dobel input*), serta menghadirkan analitik kinerja nasional berkecepatan di bawah **100 milidetik** di seluruh 4 tingkatan kewilayahan (**Mabes Polri → 36 Polda → 508+ Polres → 4.900+ Polsek**).
 3. **Membangun StashinMe ([`stashinme.biz.id`](https://stashinme.biz.id))**: Merancang dan meluncurkan platform SaaS manajemen keuangan pribadi & kolaboratif secara independen — memadukan **pemindai struk Gemini AI**, **ekspor E-Statement bergaya perbankan**, **penganggaran berbasis satuan SBM 2025**, dan **mesin jadwal cicilan/PayLater 4 mode** di atas Next.js 16, Supabase, dan Vercel.
+4. **Membangun MEPlan ([`meplan.biz.id`](https://meplan.biz.id))**: Merancang dan mengembangkan platform SaaS undangan digital, RSVP, QR Check-In, dan persiapan acara menyeluruh yang mendukung **5 kategori acara & 31 tema editorial** (Pernikahan, Ulang Tahun, Wisuda, Rapat Resmi/Korporat, dan VIP Gala Dinner), ditenagai **mesin panggung sinematik MotionFormat v3 (Canvas 2D + GSAP)**, sinkronisasi multi-tenant Supabase Cloud, serta buku tamu, amplop digital, & automasi WhatsApp terpadu.
 
 ---
 
@@ -80,13 +82,32 @@ Berangkat dari pengalaman langsung mengelola dan menganalisis data operasional n
 
 ---
 
+## 💍 Produk SaaS Independen: [MEPlan](https://meplan.biz.id) ([`omeko42/meplanner`](https://github.com/omeko42/meplanner))
+
+[**`MEPlan`**](https://meplan.biz.id) adalah platform SaaS undangan digital eksklusif, manajemen tamu & RSVP, QR Check-In meja penerima tamu, serta persiapan acara menyeluruh bergaya editorial modern (**[Platform Live](https://meplan.biz.id)** | **[Katalog Tema & Demo Interaktif](https://tbr.ink/meplan)** | **[Repositori GitHub](https://github.com/omeko42/meplanner)**).
+
+[![Platform Live](https://img.shields.io/badge/Platform%20Live-meplan.biz.id-C5A059.svg?style=flat-square&logo=vercel&logoColor=white)](https://meplan.biz.id)
+[![Kategori Acara](https://img.shields.io/badge/Katalog-5%20Kategori%20Acara%20%7C%2031%20Tema-1C1610.svg?style=flat-square)](https://meplan.biz.id)
+[![Stack](https://img.shields.io/badge/Stack-Next.js%20%7C%20GSAP%20%2B%20Canvas%202D%20%7C%20Supabase-111827.svg?style=flat-square&logo=nextdotjs&logoColor=white)](https://github.com/omeko42/meplanner)
+
+### ✨ Kapabilitas Utama Produk
+| Kapabilitas | Sorotan Rekayasa & UX |
+| :--- | :--- |
+| **Katalog Multi-Acara & 31 Tema Editorial** | Mendukung **Pernikahan**, **Ulang Tahun**, **Wisuda**, **Rapat Resmi / Instansi**, dan **VIP Gala Dinner** dalam 5 arketipe tata letak (*Editorial Classic*, *Botanical Airy*, *Polaroid Magazine*, *Nusantara Heritage*, *Modern Bento*) lengkap dengan ruang demo interaktif instan. |
+| **Mesin Sinematik MotionFormat v3 & Antrean Musik** | Sekuens pembuka prosedural **Canvas 2D + GSAP** (*Gunungan Wayang*, *Surya Mandala*, *Amplop Segel Lilin*, *Botanical Silk*, *Kertas Malam*), efek suara tersinkronisasi, pengaturan urutan playlist, dan *signed direct upload* ke Cloud Storage (menembus batas payload serverless). |
+| **Undangan Personal & Grup + Layar QR Check-In** | Tautan undangan personal hash kriptografis 21 karakter, pemisahan tegas mode **Personal vs Undangan Grup** (tamu grup bebas mengisi nama sendiri), konsol penerima tamu QR real-time, template kirim WhatsApp otomatis, serta generator kartu Story Instagram 9:16 (1080×1920 PNG). |
+| **Operasional Acara, Anggaran & Buku Kas Kado Digital** | Jadwal rangkaian multi-sesi & embed Live Streaming, checklist kolaboratif H-6 Bulan, pelacak pagu anggaran vendor, serta **Amplop Digital (Transfer Bank & QRIS)** + webhook Midtrans/Xendit yang langsung terhubung ke Buku Tamu termoderasi. |
+| **Cloud Multi-Tenant & Proteksi Anti-Bot** | Isolasi ruang kerja multi-tenant ketat di **Supabase + PostgreSQL**, proteksi form RSVP dengan **Cloudflare Turnstile**, penegakan kuota paket (`Starter`, `Personal`, `Business`, `Enterprise`), dan antarmuka dwibahasa `ID`/`EN`. |
+
+---
+
 ## 🛠️ Tumpukan Teknologi (*Technology Stack*)
 
 | Lapisan | Teknologi & Instrumen Produksi |
 | :--- | :--- |
 | **Bahasa Pemrograman** | TypeScript 5.7, JavaScript (Node.js 22/26), Python 3, SQL / PL/pgSQL |
 | **Backend, AI & API Terdistribusi** | NestJS 11.1.6, Next.js Route Handlers, Supabase (Auth, RLS, Storage), Google Gemini API, TypeORM 0.3.24, PM2 Cluster (32 workers), `@simplewebauthn/server` (FIDO2), Passport JWT, `otplib` (TOTP), Midtrans & PayPal Webhooks |
-| **Frontend & Klien Web** | Next.js 16 (App Router, Turbopack), React 19, Tailwind CSS 4, Framer Motion, Recharts, Chart.js 4.5, PrimeReact 10.9, `next-intl`, Lucide React, Offline-First IndexedDB |
+| **Frontend & Klien Web** | Next.js 14/16 (App Router, Turbopack), React 18/19, Tailwind CSS, GSAP, Framer Motion, Procedural Canvas 2D, Recharts, Chart.js 4.5, PrimeReact 10.9, `next-intl`, Lucide React, Offline-First IndexedDB |
 | **Mesin Dokumen & E-Statement** | Python 3 `ThreadingHTTPServer` (`cas_doc_service.py` — Mesin Jukminu Polri), ONLYOFFICE Document Server, Puppeteer + `qpdf`, `jsPDF` + `jspdf-autotable`, ExcelJS, `docx`, `pdfmake` |
 | **Basis Data & Caching** | PostgreSQL 15/16 (171 tabel, 433 indeks, `pg_trgm`, Advisory Locks, custom PL/pgSQL triggers, RLS), Redis (`redis:alpine`, `ioredis`, `@keyv/redis` — 1.5 GB `allkeys-lru`) |
 | **Infrastruktur & DevOps** | Vercel, Cloudflare DNS, MinIO S3 & Supabase Storage, Nginx Reverse Proxy (TLS 1.2/1.3, HSTS), Docker & Docker Compose, Systemd, Linux Crontab |
@@ -113,5 +134,5 @@ Jika karya *open-source*, produk independen, atau proyek kreatif saya bermanfaat
 
 <div align="center">
   <b>Eko Agung (`@omeko42`)</b> — <a href="https://tbr.ink/GitHub-omeko42">GitHub</a> &nbsp;|&nbsp; <a href="https://tbr.ink/meplan">MEPlan</a> &nbsp;|&nbsp; <a href="https://tbr.ink/stashinme">StashinMe</a> &nbsp;|&nbsp; <a href="https://tbr.ink/Linkedin-omeko42">LinkedIn</a> &nbsp;|&nbsp; <a href="https://saweria.co/omeko42">Saweria</a><br/>
-  <i>Full-Stack Software Engineer & System Architect • Pendiri CAS, Arsitek Utama Big Data Binops (BDB) & Kreator StashinMe</i>
+  <i>Full-Stack Software Engineer & System Architect • Pendiri CAS, Arsitek Utama Big Data Binops (BDB), Kreator MEPlan & StashinMe</i>
 </div>
